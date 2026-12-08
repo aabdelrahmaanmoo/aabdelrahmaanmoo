@@ -1,6 +1,6 @@
 # Abdelrahman Mohamed
 
-**Backend Developer · C# / .NET**
+**Aspiring .NET Backend Developer**
 
 I build backend systems that turn real business rules into reliable, maintainable code.
 
