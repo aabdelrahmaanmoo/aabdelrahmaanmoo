@@ -1,23 +1,25 @@
-## Hi, I'm Abdelrahman 👋
+# Abdelrahman Mohamed
 
-Agricultural Engineering student at Benha University, building my way into **backend development with .NET**.
+**Backend Developer · C# / .NET**
 
-- 📚 **Now:** Full-Stack .NET Engineering Diploma, and the Software Engineering Foundations Diploma at Simulation Academy
-- 🧠 **Focus:** clean C++ fundamentals, data structures, and turning real business rules into working systems
-- 🎯 **Goal:** a backend .NET internship or junior role
+I build backend systems that turn real business rules into reliable, maintainable code.
 
-### Featured projects
+### How I work
 
-| Project | What it is | Built with |
-|---|---|---|
-| [simple-bank-atm](https://github.com/aabdelrahmaanmoo/simple-bank-atm) | ATM system with PIN lockout, fees, daily limits, and admin reports | C++17 |
-| [brew-and-bite-pos](https://github.com/aabdelrahmaanmoo/brew-and-bite-pos) | Café point-of-sale: discounts, VAT, loyalty tiers, daily and weekly reports | C++17 |
-| [university-registration-system](https://github.com/aabdelrahmaanmoo/university-registration-system) | Course registration and exam scheduling with prerequisites and backtracking | C++17 |
-| [materials](https://github.com/aabdelrahmaanmoo/materials) | Study platform used by 4th-year Agricultural Engineering students | HTML · Cloudflare |
+- **Business rules first.** Every limit, fee, and validation is named and kept in one place, so the system behaves exactly as the business expects.
+- **Clear boundaries.** Business logic stays separate from input/output and storage, which keeps code easy to test and change.
+- **Strong foundations.** Data structures, algorithms, and OOP come before frameworks.
+- **Clean history.** Small commits, clear messages, and a README that explains how to run every project.
 
-### Tools
+### Stack
 
-`C++` · `Python` · `Git` · learning `C#` and `ASP.NET Core`
+**Backend:** C# · .NET · ASP.NET Core · SQL Server  
+**Foundations:** C++ · OOP · Data Structures & Algorithms  
+**Tools:** Git · GitHub · Visual Studio
+
+### Selected work
+
+See the pinned repositories below.
 
 ### Contact
 
