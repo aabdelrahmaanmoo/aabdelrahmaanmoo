@@ -1,16 +1,26 @@
-## Hi there 👋
+# Abdelrahman Mohamed
 
-<!--
-**aabdelrahmaanmoo/aabdelrahmaanmoo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineer | Backend (.NET)**
 
-Here are some ideas to get you started:
+I build backend systems that turn real business rules into reliable, maintainable code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### How I work
+
+- **Business rules first.** Every limit, fee, and validation is named and kept in one place, so the system behaves exactly as the business expects.
+- **Clear boundaries.** Business logic stays separate from input/output and storage, which keeps code easy to test and change.
+- **Strong foundations.** Data structures, algorithms, and OOP come before frameworks.
+- **Clean history.** Small commits, clear messages, and a README that explains how to run every project.
+
+### Stack
+
+**Backend:** C# · .NET · ASP.NET Core · SQL Server  
+**Foundations:** C++ · OOP · Data Structures & Algorithms  
+**Tools:** Git · GitHub · Visual Studio
+
+### Selected work
+
+See the pinned repositories below.
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/aabdelrahmaanmoo)
